@@ -1,0 +1,10 @@
+{
+  "overall_summary": "The clinical model estimates a heart-related risk of 72.26%. This rule-based explanation highlights the key medical conditions that kept the prediction stable.",
+  "rule_conditions": [
+    "Age is 58.",
+    "Resting ECG result corresponds to category 1."
+  ],
+  "doctor_note": "The prediction remained consistent mainly because of these factors: age, resting ECG result. This should be interpreted as a decision-support explanation, not a final medical diagnosis.",
+  "anchor_precision": 0.9155145929339478,
+  "anchor_coverage": 0.1125
+}

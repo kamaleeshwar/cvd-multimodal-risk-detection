@@ -1,0 +1,3 @@
+condition,feature,human_feature_name,patient_value
+age > 57.00,age,age,58.0
+restecg > 0.00,restecg,resting ECG result,1.0

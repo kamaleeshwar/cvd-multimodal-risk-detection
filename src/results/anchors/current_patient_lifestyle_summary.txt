@@ -1,0 +1,13 @@
+LIFESTYLE ANCHOR INTERPRETATION
+
+The lifestyle model estimates a heart-related risk of 95.47%. This rule-based explanation highlights the key behavioral and history-related conditions that kept the prediction stable.
+
+Stable rule conditions:
+- History of angina: yes is present.
+- General health status: fair is present.
+
+Rule precision: 0.9238
+Rule coverage: 0.0302
+
+Doctor-style summary:
+The prediction remained consistent mainly because of these factors: history of angina: Yes, general health status: Fair. This should be interpreted as a decision-support explanation, not a final medical diagnosis.

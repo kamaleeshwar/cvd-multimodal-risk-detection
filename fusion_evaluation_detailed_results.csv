@@ -1,0 +1,4 @@
+case_no,true_label,clinical_risk,lifestyle_risk,base_fusion_score,final_fusion_risk,risk_level,predicted_label,override_reason,clinical_severity_count
+1,1,0.7226,0.9547,0.8734,0.8734,High,1,clinical_severity_high_override,9
+2,0,0.3264,0.1817,0.2323,0.2323,Low,0,,0
+3,1,0.8365,0.9509,0.9109,0.9109,High,1,clinical_severity_high_override,4

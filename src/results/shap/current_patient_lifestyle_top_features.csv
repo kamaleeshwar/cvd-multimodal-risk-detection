@@ -1,0 +1,10 @@
+feature,human_feature_name,patient_value,shap_value,abs_shap_value
+HadAngina_Yes,history of angina: Yes,1.0,0.09474107060528737,0.09474107060528737
+SmokerStatus_Current_smoker_now_smokes_every_day,smoking habit: Current smoker now smokes every day,1.0,0.03601361910971978,0.03601361910971978
+GeneralHealth_Fair,general health status: Fair,1.0,0.03317706743952017,0.03317706743952017
+SleepHours,sleep duration,5.0,0.0,0.0
+BMI,body weight status,33.8,0.0,0.0
+Sex_Male,sex: Male,1.0,0.0,0.0
+HadDiabetes_Yes,diabetes history: Yes,1.0,0.0,0.0
+AgeCategory_Age_55_to_59,age group: Age 55 to 59,1.0,0.0,0.0
+AlcoholDrinkers_Yes,alcohol intake: Yes,1.0,0.0,0.0

@@ -1,0 +1,10 @@
+{
+  "overall_summary": "The lifestyle model estimates a heart-related risk of 95.47%. This explanation focuses on the behavioral and health-history factors from this patient's current input.",
+  "what_is_increasing_risk": [
+    "Your history of angina: Yes is increasing the overall lifestyle-related heart risk.",
+    "Your smoking habit: Current smoker now smokes every day is increasing the overall lifestyle-related heart risk.",
+    "Your general health status: Fair is increasing the overall lifestyle-related heart risk."
+  ],
+  "what_may_be_helping_or_less_concerning": [],
+  "doctor_note": "The main factors driving this result are history of angina: Yes, smoking habit: Current smoker now smokes every day, general health status: Fair. This should be interpreted as a decision-support explanation, not a final medical diagnosis."
+}

@@ -1,0 +1,14 @@
+LIFESTYLE SHAP INTERPRETATION
+
+The lifestyle model estimates a heart-related risk of 95.47%. This explanation focuses on the behavioral and health-history factors from this patient's current input.
+
+What is increasing the risk:
+- Your history of angina: Yes is increasing the overall lifestyle-related heart risk.
+- Your smoking habit: Current smoker now smokes every day is increasing the overall lifestyle-related heart risk.
+- Your general health status: Fair is increasing the overall lifestyle-related heart risk.
+
+What may be helping or less concerning:
+- No clear protective factor stood out strongly in this explanation.
+
+Doctor-style summary:
+The main factors driving this result are history of angina: Yes, smoking habit: Current smoker now smokes every day, general health status: Fair. This should be interpreted as a decision-support explanation, not a final medical diagnosis.

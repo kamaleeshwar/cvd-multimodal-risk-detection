@@ -1,0 +1,15 @@
+CLINICAL SHAP INTERPRETATION
+
+The clinical model estimates a heart-related risk of 72.26%. This explanation focuses on the medical factors from this patient's current input.
+
+What is increasing the risk:
+- Your age (58) is increasing the overall heart risk in this assessment.
+- Your sex-related pattern in the model is increasing the overall heart risk.
+- Your blood glucose level (186) is increasing the current risk.
+- Your body weight status with BMI 33.80 is increasing the risk.
+
+What may be helping or less concerning:
+- The chest pain pattern entered here is reducing the final risk.
+
+Doctor-style summary:
+The main factors driving this result are age, sex, blood glucose, body weight status. This should be interpreted as a decision-support explanation, not a final medical diagnosis.

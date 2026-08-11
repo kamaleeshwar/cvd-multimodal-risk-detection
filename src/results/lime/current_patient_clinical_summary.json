@@ -1,0 +1,14 @@
+{
+  "overall_summary": "The clinical model estimates a heart-related risk of 72.26%. This explanation focuses on the medical factors from this patient's current input.",
+  "what_is_increasing_risk": [
+    "Your age (58) is increasing the overall heart risk in this assessment.",
+    "Your systolic blood pressure (165) is increasing the overall risk.",
+    "Exercise-related chest discomfort is increasing the heart risk.",
+    "Your fasting blood sugar status is increasing the overall risk."
+  ],
+  "what_may_be_helping_or_less_concerning": [
+    "The chest pain pattern entered here is reducing the final risk.",
+    "The stress-related ECG change value (2.40) is reducing the heart risk."
+  ],
+  "doctor_note": "The main factors driving this result are age, systolic blood pressure, exercise-related chest discomfort, fasting blood sugar. This should be interpreted as a decision-support explanation, not a final medical diagnosis."
+}
